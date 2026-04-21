@@ -16,4 +16,8 @@ routes.post("/login", LoginUser)
 routes.post("/chartSend", ChartData)
 routes.post("/dataSend", AddChart)
 routes.get("/dataCheck", findData)
+
+routes.get("/live", (req, res)=>{
+    res.send("This is the live data")
+})
 module.exports = routes;
